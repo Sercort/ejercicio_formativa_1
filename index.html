@@ -3,30 +3,140 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mi Proyecto Web Básico</title>
+    <title>Taller de Desarrollo Web 2026</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <h1>Bienvenido a Mi Proyecto Web</h1>
+    <header class="header-principal">
+        <h1>🚀 Taller de Desarrollo Web</h1>
+        <p class="subtitulo">Aprende HTML, CSS y JavaScript desde cero</p>
     </header>
     
+    <nav class="navbar">
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#descripcion">Descripción</a></li>
+            <li><a href="#temario">Temario</a></li>
+            <li><a href="#registro">Registro</a></li>
+        </ul>
+    </nav>
+    
     <main>
-        <section class="contenido">
-            <p>Este es un proyecto web básico creado con HTML, CSS y JavaScript. 
-            Es una excelente manera de aprender sobre las tecnologías fundamentales de la web.</p>
+        <!-- Sección destacada -->
+        <section id="inicio" class="seccion-destacada">
+            <div class="contenedor-destacado">
+                <h2>¡Únete al Taller Más Emocionante del 2026!</h2>
+                <p>Domina las tecnologías fundamentales del desarrollo web en tan solo 4 semanas.</p>
+                <button id="botonRegistro" class="boton-primario">Registraré Ahora</button>
+                <p id="mensaje-registro" class="mensaje"></p>
+            </div>
+        </section>
+        
+        <!-- Sección de descripción -->
+        <section id="descripcion" class="contenido">
+            <h2>Descripción General del Evento</h2>
+            <p>El <strong>Taller de Desarrollo Web</strong> es una experiencia intensiva y práctica diseñada para principiantes 
+            que desean aprender los fundamentos del desarrollo web moderno. Durante este taller, trabajarás con profesionales 
+            de la industria y adquirirás habilidades prácticas que puedes aplicar de inmediato en tus proyectos.</p>
             
-            <button id="miBoton" class="boton">Haz clic aquí</button>
-            <p id="mensaje"></p>
+            <div class="info-evento">
+                <div class="info-item">
+                    <h3>📅 Fecha</h3>
+                    <p>15 de Abril - 15 de Mayo, 2026</p>
+                </div>
+                <div class="info-item">
+                    <h3>⏰ Duración</h3>
+                    <p>4 semanas | 8 horas semanales</p>
+                </div>
+                <div class="info-item">
+                    <h3>👥 Participantes</h3>
+                    <p>Máximo 30 personas</p>
+                </div>
+                <div class="info-item">
+                    <h3>💰 Precio</h3>
+                    <p>$99 USD (Acceso de por vida)</p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Sección de temario -->
+        <section id="temario" class="temario">
+            <h2>Temario del Taller</h2>
+            <div class="modulos">
+                <div class="modulo">
+                    <h3>Módulo 1: Fundamentos de HTML</h3>
+                    <ul>
+                        <li>Estructura básica de HTML</li>
+                        <li>Elementos y atributos</li>
+                        <li>Formularios interactivos</li>
+                        <li>Semántica HTML5</li>
+                    </ul>
+                </div>
+                
+                <div class="modulo">
+                    <h3>Módulo 2: Estilos con CSS</h3>
+                    <ul>
+                        <li>Selectores CSS</li>
+                        <li>Propiedades de estilo</li>
+                        <li>Flexbox y Grid</li>
+                        <li>Diseño responsivo</li>
+                    </ul>
+                </div>
+                
+                <div class="modulo">
+                    <h3>Módulo 3: Interactividad con JavaScript</h3>
+                    <ul>
+                        <li>Sintaxis básica de JavaScript</li>
+                        <li>Manipulación del DOM</li>
+                        <li>Eventos y manejadores</li>
+                        <li>Proyectos prácticos</li>
+                    </ul>
+                </div>
+                
+                <div class="modulo">
+                    <h3>Módulo 4: Proyecto Final</h3>
+                    <ul>
+                        <li>Integración de tecnologías</li>
+                        <li>Mejores prácticas</li>
+                        <li>Depuración y optimización</li>
+                        <li>Presentación de proyectos</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Sección de registro -->
+        <section id="registro" class="registro">
+            <h2>¿Qué Necesitas para Empezar?</h2>
+            <div class="requisitos">
+                <div class="requisito-item">
+                    <span class="icono">✓</span>
+                    <p>Computadora con navegador web</p>
+                </div>
+                <div class="requisito-item">
+                    <span class="icono">✓</span>
+                    <p>Editor de código (VSCode recomendado)</p>
+                </div>
+                <div class="requisito-item">
+                    <span class="icono">✓</span>
+                    <p>Disposición para aprender</p>
+                </div>
+                <div class="requisito-item">
+                    <span class="icono">✓</span>
+                    <p>4 horas semanales para el taller</p>
+                </div>
+            </div>
             
-            <div class="contador">
-                <p>Contador de clics: <span id="contador">0</span></p>
+            <button id="botonRegistroFinal" class="boton-primario boton-grande">¡Quiero Inscribirme Ahora!</button>
+            <div class="contador-inscritos">
+                <p>Inscritos hasta el momento: <span id="contador">0</span>/30</p>
             </div>
         </section>
     </main>
     
     <footer>
-        <p>&copy; 2026 Mi Proyecto Web. Todos los derechos reservados.</p>
+        <p>&copy; 2026 Taller de Desarrollo Web. Todos los derechos reservados.</p>
+        <p>Contacto: info@tallerwebdevs.com</p>
     </footer>
     
     <script src="script.js"></script>
